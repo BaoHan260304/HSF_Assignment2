@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="600.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.quannm.hsf_assignment2.controller.admin.ManageCarsController">
+   <top>
+      <HBox alignment="CENTER_LEFT" prefHeight="60.0" spacing="20.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label text="Manage Cars">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <HBox HBox.hgrow="ALWAYS" />
+            <Button mnemonicParsing="false" onAction="#handleAddNewCar" style="-fx-background-color: #4CAF50;" text="Add New Car" textFill="WHITE" />
+            <Button mnemonicParsing="false" onAction="#handleRefresh" text="Refresh" />
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="20.0" right="20.0" top="10.0" />
+         </padding>
+      </HBox>
+   </top>
+   <center>
+      <TableView fx:id="carsTableView" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+        <columns>
+          <TableColumn fx:id="idColumn" prefWidth="50.0" text="ID" />
+          <TableColumn fx:id="nameColumn" prefWidth="150.0" text="Name" />
+            <TableColumn fx:id="modelYearColumn" prefWidth="80.0" text="Year" />
+            <TableColumn fx:id="colorColumn" prefWidth="100.0" text="Color" />
+            <TableColumn fx:id="capacityColumn" prefWidth="70.0" text="Capacity" />
+            <TableColumn fx:id="priceColumn" prefWidth="100.0" text="Price/Day" />
+            <TableColumn fx:id="statusColumn" prefWidth="100.0" text="Status" />
+            <TableColumn fx:id="producerColumn" prefWidth="150.0" text="Producer" />
+            <TableColumn fx:id="actionsColumn" prefWidth="150.0" text="Actions" />
+        </columns>
+         <BorderPane.margin>
+            <Insets bottom="10.0" left="10.0" right="10.0" />
+         </BorderPane.margin>
+      </TableView>
+   </center>
+   <bottom>
+      <HBox alignment="CENTER_LEFT" prefHeight="40.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="statusLabel" text="Status: Ready">
+               <padding>
+                  <Insets left="20.0" />
+               </padding>
+            </Label>
+         </children>
+      </HBox>
+   </bottom>
+</BorderPane>
